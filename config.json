@@ -9,7 +9,7 @@
     "com.example.examapp"
   ],
   "system_tiles": [],
-  "night_lock": "23:00-04:30",
+  "night_lock": "23:30-04:30",
   "helper_packages": [
     "com.google.android.googlequicksearchbox"
   ],
