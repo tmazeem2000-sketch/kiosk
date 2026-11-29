@@ -16,7 +16,7 @@
   "admin_pin_sha256": "ae8f2aaa3551393ff67b3506cfdad1027a84c660aa69c7f584e560b6013cf40c",
   "frp_account_id": "113674747972493766633",
   "report_url": "https://script.google.com/macros/s/AKfycbyA6OGJwYJOhPGJmxZKkktFZDneLpB0nyAUplQtkcgqGnKwVAwa6879Fa4cHXcMvlQPFw/exec",
-  "kiosk_version": 21,
+  "kiosk_version": 22,
   "kiosk_apk_url": "https://tmazeem2000-sketch.github.io/kiosk/kiosk.apk",
   "apps": [
     {
